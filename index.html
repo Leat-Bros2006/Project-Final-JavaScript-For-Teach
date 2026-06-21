@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-commerce Website</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+    <div class="main-login">
+        <h3>Welcome</h3>
+        <p class="title">Sign in to continue</p>
+        <form>
+            <div class="group-form">
+                <label>Email</label> <br>
+                <input id="email" type="email" placeholder="Enter your email">
+            </div>
+            <div class="group-form">
+                <label>Password</label> <br>
+                <input id="password" type="password" placeholder="Enter your password">
+            </div>
+            <div class="group-form">
+                <button id="btn_login" type="button">Login</button>
+            </div>
+
+            <!-- msg -->
+            <div id="smg_field">
+                <!-- <p class="error_smg">Email or password is incorrect!</p> -->
+            </div>
+
+            <div id="smg_value">
+                <!-- <p class="error_smg">Please input Field</p> -->
+            </div>
+        </form>
+    </div>
+</body>
+<script>
+    const btnLogin = document.getElementById("btn_login")
+    const msgField = document.getElementById("smg_field")
+    const msgValue = document.getElementById("smg_value")
+
+    btnLogin.addEventListener("click", () => {
+        // 1. get element from html
+        const email = document.getElementById("email")
+        const password = document.getElementById("password")
+
+        // console.log(email, password)
+
+        // 2. get value from user/input tag
+        const valueEmail = email.value.trim()
+        const valuePassword = password.value.trim()
+
+        msgValue.innerHTML = ""
+        msgField.innerHTML = ""
+
+        if (valueEmail === "" || valuePassword === "") {
+            msgValue.innerHTML = `<p class="error_smg">Please input Field</p>`
+            return;
+        }
+
+
+        // console.log(valueEmail, valuePassword)
+        if (valueEmail === "user@gmail.com" && valuePassword === "123") {
+            location.href = "home.html"
+        } else {
+            msgField.innerHTML = `<p class="error_smg">Email or password is incorrect!</p>`
+        }
+    })
+</script>
+
+</html>
