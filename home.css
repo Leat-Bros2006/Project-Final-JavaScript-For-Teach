@@ -194,19 +194,6 @@ body {
     background-color: rgb(2, 2, 224);
 }
 
-
-/* --------- Loading & Error --------- */
-.loading{
-    margin-bottom: 4px;
-    height: 70vh;
-}
-
-.load-error{
-    color: red;
-}
-
-
-
 /* ==================== Form ==================== */
 .add-product {
     padding: 15px 100px;
