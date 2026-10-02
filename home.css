@@ -145,14 +145,20 @@ body {
     margin-bottom: 5px;
     font-weight: normal;
     overflow: hidden;
-    text-transform: capitalize;
+    /* text-transform: capitalize; */
 
-    display: -webkit-box; /* បើកមុខងារគ្រប់គ្រងប្លុកអត្ថបទ។​ */
-    -webkit-line-clamp: 1; /* កំណត់ឱ្យបង្ហាញតែ 1 បន្ទាត់ */
-    -webkit-box-orient: vertical; /* រៀបអក្សរតាមទិសបញ្ឈរ។ */
-    overflow: hidden; /* លាក់អក្សរដែលលើស។ */
-    text-overflow: ellipsis; /* បង្ហាញសញ្ញា ... បើអក្សរលើស */
-    white-space: nowrap; /* បង្ខំមិនឱ្យចុះបន្ទាត់ថ្មី */
+    display: -webkit-box;
+    /* បើកមុខងារគ្រប់គ្រងប្លុកអត្ថបទ។​ */
+    -webkit-line-clamp: 1;
+    /* កំណត់ឱ្យបង្ហាញតែ 1 បន្ទាត់ */
+    -webkit-box-orient: vertical;
+    /* រៀបអក្សរតាមទិសបញ្ឈរ។ */
+    overflow: hidden;
+    /* លាក់អក្សរដែលលើស។ */
+    text-overflow: ellipsis;
+    /* បង្ហាញសញ្ញា ... បើអក្សរលើស */
+    white-space: nowrap;
+    /* បង្ខំមិនឱ្យចុះបន្ទាត់ថ្មី */
 }
 
 .popular-product .product-box .box-title .title {
@@ -299,7 +305,7 @@ td button:hover {
     opacity: .8;
 }
 
-.error-form{
+.error-form {
     text-align: center;
     color: red;
 }

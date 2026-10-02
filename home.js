@@ -1,40 +1,3 @@
-// ================ Navbar ================
-let menuNavbar = document.getElementById("menu_navbar")
-
-const menus = [
-    {
-        menu: "Home"
-    },
-    {
-        menu: "Product"
-    },
-    {
-        menu: "About"
-    },
-    {
-        menu: "Contact"
-    }
-]
-
-let result = menus.map((menu) => {
-    return `
-        <li><a href="#">${menu.menu}</a></li>
-    `
-}).join("")
-
-menuNavbar.innerHTML = result;
-
-
-
-
-
-// parameter
-// const info = (name) =>{
-//     console.log(name)
-// }
-
-// // Argument
-// info("Bros")
 // ================ Popular Products ================
 let productBox = document.getElementById("product_box")
 let searchProduct = document.getElementById("search_product")
@@ -67,14 +30,14 @@ const rednerProduct = (products) => {
 
 const fetchDataFromApi = async () => {
 
-    loading.style.display = "block"
+    loading.innerHTML = `<p style="height: 100vh;">Loading...</p>`
 
     try {
         let response = await fetch("https://fakestoreapi.com/products")
         allProducts = await response.json()
         rednerProduct(allProducts)
     } catch (error) {
-        load_error.innerHTML = `<p>Something went wrong</p>`
+        load_error.innerHTML = `<p style="height: 100vh;">Something went wrong</p>`
     } finally {
         loading.style.display = "none"
     }

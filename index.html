@@ -15,10 +15,10 @@
             <h3>MyStore</h3>
         </div>
         <ul class="my-menus" id="menu_navbar">
-            <!-- <li><a href="#">Home</a></li>
+            <li><a href="#">Home</a></li>
             <li><a href="#">Products</a></li>
             <li><a href="#">About</a></li>
-            <li><a href="#">Contact</a></li> -->
+            <li><a href="#">Contact</a></li>
         </ul>
         <div class="search-box">
             <input id="search_product" type="text" placeholder="Search product...">
@@ -26,7 +26,7 @@
     </nav>
 
     <!-- ============== Hero ============== -->
-    <section class="hero">
+    <!-- <section class="hero">
         <div class="hero-text">
             <h1>Best Product For Your Life</h1>
             <button>Shop Now</button>
@@ -34,18 +34,18 @@
         <div class="hero-image">
             <img src="https://cdn-icons-png.flaticon.com/512/3081/3081559.png">
         </div>
-    </section>
+    </section> -->
 
     <!-- ============== Popular Products ============== -->
     <section class="popular-product">
         <h2>Popular Products</h2>
 
         <div id="loading" class="loading">
-            <p>Loading...</p>
+            <!-- <p style="height: 300px;">Loading...</p> -->
         </div>
 
         <div id="load_error" class="load-error">
-            <!-- <p>Something went wrong</p> -->
+            <!-- <p style="height: 300px;">Something went wrong</p> -->
         </div>
 
         <div id="product_box" class="product-box">
@@ -66,48 +66,6 @@
         </div>
     </section>
 
-    <!-- ============== Form ============== -->
-    <section class="add-product">
-        <h2>Add New Product</h2>
-        <section class="form-input">
-            <form id="product_form">
-                <input id="id" type="number" placeholder="Product ID">
-                <input id="name" type="text" placeholder="Product Name">
-                <input id="price" type="number" placeholder="Price">
-                <textarea id="msg" placeholder="Description"></textarea>
-                <button type="submit" class="btn-same">Add Product</button>
-
-                <div id="error_form" class="error-form">
-                    <!-- <p>Please input form</p> -->
-                </div>
-            </form>
-
-            <table border="1">
-                <thead>
-                    <tr>
-                        <th>Product ID</th>
-                        <th>Product Name</th>
-                        <th>Price</th>
-                        <th>Message</th>
-                        <th>Action</th>
-                    </tr>
-                </thead>
-                <tbody id="product_table">
-                    <!-- <tr>
-                        <td>1</td>
-                        <td>iPhone 15</td>
-                        <td>Good Product</td>
-                        <td>$999</td>
-                        <td>
-                            <button>Edit</button>
-                            <button>Delete</button>
-                        </td>
-                    </tr> -->
-                </tbody>
-            </table>
-        </section>
-    </section>
-
     <!-- ============== Footer ============== -->
     <footer class="footer">
         <div class="footer-bottom">
@@ -116,4 +74,5 @@
     </footer>
 </body>
 <script src="./home.js"></script>
+
 </html>
